@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taksh458.github.io/portfolio-website/sitemap.xml
